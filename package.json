@@ -1,0 +1,18 @@
+{
+  "name": "intaj-invoice-mcp",
+  "version": "0.1.0",
+  "description": "MCP server that turns a conversation into a ready-to-edit invoice link for the free Intaj invoice maker. No account, no network calls, the invoice data stays in the link's #fragment.",
+  "type": "module",
+  "bin": { "intaj-invoice-mcp": "index.js" },
+  "main": "index.js",
+  "files": ["index.js", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "keywords": ["mcp", "model-context-protocol", "invoice", "freelancer", "quote", "vat", "intaj"],
+  "homepage": "https://intaj.shop/tools/invoice-generator/?ref=mcp-npm",
+  "repository": { "type": "git", "url": "git+https://github.com/IntajShop/intaj-invoice-mcp.git" },
+  "bugs": { "url": "https://github.com/IntajShop/intaj-invoice-mcp/issues" },
+  "author": "Intaj Studio <support@intaj.shop>",
+  "license": "MIT",
+  "mcpName": "shop.intaj/invoice",
+  "scripts": { "test": "node test.js" }
+}

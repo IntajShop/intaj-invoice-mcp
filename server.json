@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "shop.intaj/invoice",
+  "title": "Intaj Invoice",
+  "description": "Turn a conversation into a ready-to-edit invoice or quote link for the free Intaj invoice maker.",
+  "version": "0.1.0",
+  "websiteUrl": "https://intaj.shop/tools/invoice-generator/?ref=mcp-registry",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "intaj-invoice-mcp",
+      "version": "0.1.0",
+      "transport": { "type": "stdio" }
+    }
+  ]
+}
