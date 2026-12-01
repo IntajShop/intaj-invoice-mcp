@@ -1,5 +1,7 @@
 # intaj-invoice-mcp
 
+[![IntajShop/intaj-invoice-mcp MCP server](https://glama.ai/mcp/servers/IntajShop/intaj-invoice-mcp/badges/score.svg)](https://glama.ai/mcp/servers/IntajShop/intaj-invoice-mcp)
+
 A tiny [Model Context Protocol](https://modelcontextprotocol.io) server that turns a conversation into a ready-to-edit
 invoice or quote in the free [Intaj invoice maker](https://intaj.shop/tools/invoice-generator/?ref=github-mcp).
 
