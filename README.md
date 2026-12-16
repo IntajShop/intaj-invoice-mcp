@@ -1,5 +1,7 @@
 # intaj-invoice-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-intajshop-intaj-invoice-mcp-05addbbb/badge.svg)](https://www.tensorblock.co/mcp/servers/github-intajshop-intaj-invoice-mcp-05addbbb)
+
 [![IntajShop/intaj-invoice-mcp MCP server](https://glama.ai/mcp/servers/IntajShop/intaj-invoice-mcp/badges/score.svg)](https://glama.ai/mcp/servers/IntajShop/intaj-invoice-mcp)
 
 A tiny [Model Context Protocol](https://modelcontextprotocol.io) server that turns a conversation into a ready-to-edit
